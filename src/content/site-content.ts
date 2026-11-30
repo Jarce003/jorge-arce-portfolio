@@ -147,7 +147,7 @@ export const siteContent = {
       metrics: [
         { value: String(projectDefinitions.length), label: "productos desarrollados" },
         { value: "De idea a producto", label: "definición, pruebas y evolución" },
-        { value: "C1", label: "nivel de inglés" },
+        { value: "B2", label: "nivel de inglés" },
       ],
     },
     projectsSection: {
@@ -255,12 +255,12 @@ export const siteContent = {
       "paragraphs": [
         "Soy Jorge Arce, Ingeniero en Sistemas graduado de la Universidad Autónoma de Centro América con la distinción Summa Cum Laude Probatus.",
         "Mi experiencia en atención de emergencias desde 2014, incluyendo instrucción y coordinación, me ha permitido observar procedimientos reales y comprender el valor de la claridad, las reglas y la toma de decisiones.",
-        "No escribo manualmente el código de las aplicaciones. Identifico oportunidades de mejora, estudio los procesos, defino los productos, coordino el desarrollo con IA y valido los resultados. FireTrack, EvacuaPlan y Acreditaciones demuestran este modo de trabajo."
+        "No escribo manualmente el código de las aplicaciones. Identifico oportunidades de mejora, estudio los procesos, defino los productos, coordino el desarrollo con IA y valido los resultados. FireTrack, Hidráulica Operativa, EvacuaPlan y Acreditaciones demuestran este modo de trabajo."
       ],
       "facts": [
         "Costa Rica",
         "Español nativo",
-        "Inglés C1",
+        "Inglés B2",
         "Disponible para trabajo remoto"
       ],
       "linkedinLabel": "Ver perfil de LinkedIn"
@@ -316,7 +316,7 @@ export const siteContent = {
       metrics: [
         { value: String(projectDefinitions.length), label: "developed projects" },
         { value: "Idea to product", label: "definition, testing and evolution" },
-        { value: "C1", label: "English proficiency" },
+        { value: "B2", label: "English proficiency" },
       ],
     },
     projectsSection: {
@@ -424,12 +424,12 @@ export const siteContent = {
       "paragraphs": [
         "I am Jorge Arce, a Systems Engineer who graduated from Universidad Autónoma de Centro América with the Summa Cum Laude Probatus distinction.",
         "My emergency response experience since 2014, including instruction and coordination, has taught me how to observe real workflows and understand the importance of clear rules and decisions.",
-        "I do not manually write the application code. I identify improvement opportunities, study processes, define the product, coordinate AI-assisted development and validate the results. FireTrack, EvacuaPlan and Accreditations illustrate this approach."
+        "I do not manually write the application code. I identify improvement opportunities, study processes, define the product, coordinate AI-assisted development and validate the results. FireTrack, Operational Hydraulics, EvacuaPlan and Accreditations illustrate this approach."
       ],
       "facts": [
         "Costa Rica",
         "Native Spanish",
-        "English C1",
+        "English B2",
         "Available for remote work"
       ],
       "linkedinLabel": "View LinkedIn profile"
