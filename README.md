@@ -18,9 +18,9 @@ A multi-company fire extinguisher management product covering inventory, inspect
 
 ### Hidráulica Operativa
 
-A mobile-friendly hydraulic calculations application for fire apparatus operators, covering hose-line pressure, flow, friction calculations and pumping operations. The public app is at https://hidraulica-operativa-demo.pages.dev/.
+A mobile-first PWA for fire apparatus operators. It brings together hose-line pressure and friction, incident water-flow estimates, pump capacity, foam, operational records and water-shuttle calculations. Relay pumping planning is being developed separately and should not be presented as a live feature until released. The public app is at https://hidraulica-operativa-demo.pages.dev/.
 
-**My role:** identifying field needs, defining the operational calculation flow, validating formulas and usability, and coordinating AI-assisted implementation.
+**My role:** studying field workflows, specifying operating rules and calculation requirements, prioritizing user experience, testing scenarios and validating outcomes while coordinating AI-assisted implementation.
 
 **3D world:** its own pump-operations building occupies EvacuaPlan's former location. The original EvacuaPlan Studio building is preserved in a newly accessible southern parcel.
 
